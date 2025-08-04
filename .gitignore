@@ -1,0 +1,50 @@
+# Ignorar el entorno virtual
+# La carpeta "venv" es la convención que usamos.
+# Si tu entorno virtual tiene otro nombre, por ejemplo "env", cámbialo.
+venv/
+env/
+
+# Archivos de Python
+# Archivos compilados (bytecode)
+__pycache__/
+*.py[cod]
+*.$py.class
+
+# Archivos de la base de datos
+# Django usa SQLite por defecto, así que ignoramos el archivo db.sqlite3.
+# Si usas otra base de datos, este archivo puede no existir.
+db.sqlite3
+
+# Archivos de Django y del servidor
+manage.pyc
+
+# Ignorar la carpeta de archivos de usuario (subidas de media)
+# Es una buena práctica no subir los archivos que los usuarios suben.
+/media/
+
+# Archivos estáticos generados
+# Por defecto, se crea una carpeta "static" para los archivos estáticos colectados.
+# No la subimos ya que se genera en el servidor de producción.
+/static/
+
+# Archivos de configuración sensibles
+# Se recomienda usar un archivo .env para las claves secretas.
+# Es crucial no subir este archivo a Git.
+.env
+.flaskenv
+
+# Archivos de editores e IDEs (opcional)
+# Ignorar archivos de Visual Studio Code
+.vscode/
+
+# Ignorar archivos de JetBrains (PyCharm)
+.idea/
+
+# Historial de comandos de shell
+.python_history
+.bash_history
+.zsh_history
+
+# Archivos de logs
+*.log
+*.sqlite3-journal
